@@ -1,0 +1,18 @@
+PartitionsJensen (standalone package)
+Copyright 2026 Sky (GitHub: ChironTheCentaur)
+
+The original work in this package (PartitionsJensen/, XiJensenLarge/, XiTaylor/, JensenPolya/, DeBruijnNewman/,
+Hurwitz/, the top-level .lean files, check.py, controls/) is licensed under the Apache License, Version 2.0 (see
+LICENSE), except as stated below.
+
+target/JensenPolynomialsWrightCircleWanted.lean is copied unchanged from facebookresearch/atlas-lean (commit fa0c8033,
+WantedExt/Combinatorics/Enumerative/), Copyright (c) Meta Platforms, Inc. and affiliates, licensed under the Apache
+License, Version 2.0 (LICENSE.atlas-lean, which carries Meta's preface). The statements of
+`eventually_jensen_hyperbolic_coloredPartitions` and `eventually_jensen_hyperbolic_partitions_parts_mod` in
+PartitionsJensen/Target.lean are copied verbatim from that file.
+
+The first part of PartitionsJensen/EulerMaclaurin.lean (namespace PartitionsJensen.EMPort) is ported from girving/interval
+(commit 2c89204b, Interval/EulerMaclaurin/), Copyright (c) 2026 Peter Shiller, licensed under the Apache License,
+Version 2.0; the changes are listed in the file's header.
+
+Mathlib, PrimeNumberTheoremAnd and the Lean toolchain packages are fetched at build time and are not included.

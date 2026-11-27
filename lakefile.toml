@@ -1,0 +1,18 @@
+name = "PartitionsJensen"
+version = "0.1.0"
+defaultTargets = ["PartitionsJensenPkg"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "PrimeNumberTheoremAnd"
+git = "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd"
+rev = "127b50e33f6033e2147921167a117af96d9ba4ea"
+
+# Every module of the closure is a build target (globs), not only those the root reaches.
+[[lean_lib]]
+name = "PartitionsJensenPkg"
+roots = ["PartitionsJensenPkg"]
+globs = ["PartitionsJensenPkg", "Hurwitz", "PartitionsJensen", "XiJensenLarge", "XiTaylor", "DeBruijnNewman.+", "Hurwitz.+", "JensenPolya.+", "PartitionsJensen.+", "XiJensenLarge.+", "XiTaylor.+"]
